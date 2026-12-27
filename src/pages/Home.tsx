@@ -34,7 +34,7 @@ const faqs: Array<[string, string]> = [
   ],
   [
     "Are you open to opportunities and collaborations?",
-    "Yes. I'm open to software engineering opportunities, internships, freelance projects, and technical collaborations. Feel free to reach out by email or through the contact page.",
+    "Yes. I'm open to software engineering opportunities, internships, freelance projects, and technical collaborations. Feel free to reach out by email.",
   ],
 ];
 
@@ -86,12 +86,6 @@ export default function Home() {
               className="text-ink-soft hover:text-ink inline-flex min-h-11 items-center text-sm underline-offset-4 transition-colors hover:underline"
             >
               About
-            </Link>
-            <Link
-              to="/contact"
-              className="text-ink-soft hover:text-ink inline-flex min-h-11 items-center text-sm underline-offset-4 transition-colors hover:underline"
-            >
-              Contact
             </Link>
           </div>
         </div>

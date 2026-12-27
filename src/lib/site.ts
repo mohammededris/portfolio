@@ -7,7 +7,6 @@ export const site = {
   location: "Cairo, Egypt",
   tagline:
     "Backend engineer building reliable APIs, full-stack products and well-tested systems.",
-  turnstileSiteKey: "0x4AAAAAAHC8gcMo1QleZLnm",
   url: "https://me.anylabs.dev",
   ogImage: "https://me.anylabs.dev/og-image.png",
 };

@@ -2,9 +2,9 @@ import { Link, NavLink } from "react-router-dom";
 import { cn } from "@/lib/cn";
 
 const links = [
+  { to: "/", label: "Home" },
   { to: "/projects", label: "Projects" },
   { to: "/about", label: "About" },
-  { to: "/contact", label: "Contact" },
 ];
 
 export default function Nav() {
@@ -28,6 +28,7 @@ export default function Nav() {
             <NavLink
               key={link.to}
               to={link.to}
+              end={link.to === "/"}
               className={({ isActive }) =>
                 cn(
                   "inline-flex min-h-11 items-center px-2.5 text-sm transition-colors sm:px-3",

@@ -8,10 +8,10 @@ export default function Footer() {
         <p className="text-ink font-serif text-lg">AnyLabs</p>
         <div className="flex items-center gap-4 text-sm">
           <Link
-            to="/contact"
+            to="/"
             className="text-ink-soft hover:text-ink transition-colors"
           >
-            Contact
+            Home
           </Link>
           <a
             href={socials.github}

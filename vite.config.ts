@@ -26,7 +26,7 @@ const routeMeta: RouteMeta[] = [
           <li><a href="https://mustschedulemaker.anylabs.dev/">MUSTScheduleMaker</a> (2025) — AI-powered course schedule maker using Azure AI Foundry behind RESTful Express.js and MongoDB APIs. Processed 600+ API requests.</li>
           <li><a href="https://benago-landing-page.vercel.app/">Benago</a> (2026) — Full-stack online courses platform built with React, Express.js, MongoDB, and Clerk.</li>
         </ul>
-        <p><a href="/">Home</a> | <a href="/about">About</a> | <a href="/contact">Contact</a></p>
+        <p><a href="/">Home</a> | <a href="/about">About</a></p>
       </main>`,
   },
   {
@@ -46,19 +46,7 @@ const routeMeta: RouteMeta[] = [
           <li>DevOps Training — Telecom Egypt (WE)</li>
         </ul>
         <p>Email: <a href="mailto:mohammededris@anylabs.dev">mohammededris@anylabs.dev</a> | Phone: <a href="tel:+201145889968">+20 114 588 9968</a></p>
-        <p><a href="/">Home</a> | <a href="/projects">Projects</a> | <a href="/contact">Contact</a></p>
-      </main>`,
-  },
-  {
-    path: "contact",
-    title: "Contact — Mohammed Nasser | AnyLabs",
-    description:
-      "Get in touch with Mohammed Nasser at AnyLabs for backend engineering roles, full-stack projects, or technical collaborations.",
-    noscript: `<main>
-        <h1>Contact Mohammed Nasser — AnyLabs</h1>
-        <p>Have a project, a role, or something to discuss? Reach out directly and usually expect a reply within a day or two.</p>
-        <p>Email: <a href="mailto:mohammededris@anylabs.dev">mohammededris@anylabs.dev</a> | Phone: <a href="tel:+201145889968">+20 114 588 9968</a></p>
-        <p><a href="/">Home</a> | <a href="/projects">Projects</a> | <a href="/about">About</a></p>
+        <p><a href="/">Home</a> | <a href="/projects">Projects</a></p>
       </main>`,
   },
 ];

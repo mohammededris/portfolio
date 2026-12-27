@@ -21,7 +21,6 @@
 - [Home](https://me.anylabs.dev/): Overview, snapshot, core stack, and frequently asked questions.
 - [Projects](https://me.anylabs.dev/projects): Selected full-stack and backend builds with live demos.
 - [About](https://me.anylabs.dev/about): Experience, education, technical skillset, certifications, and contact links.
-- [Contact](https://me.anylabs.dev/contact): Contact form protected by Cloudflare Turnstile and direct email link.
 
 ## Selected Projects
 
