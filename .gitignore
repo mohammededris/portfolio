@@ -1,0 +1,15 @@
+node_modules
+.agent/
+.impeccable/
+
+
+dist
+dist-ssr
+*.local
+.DS_Store
+*.log
+npm-debug.log*
+.vscode/*
+!.vscode/extensions.json
+.idea
+

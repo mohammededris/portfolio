@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@import "@fontsource-variable/geist/index.css";
+@import "@fontsource/habibi/latin-400.css";
+
+@theme {
+  --font-sans: "Geist Variable", "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Habibi", ui-serif, Georgia, "Times New Roman", serif;
+  --font-mono: "SFMono-Regular", ui-monospace, "Menlo", monospace;
+
+  --color-canvas: #fbf5ef;
+  --color-panel: #fffdfb;
+  --color-ink: #1a0a06;
+  --color-ink-soft: #59483e;
+  --color-ink-faint: #75645a;
+  --color-line: #e9ddd2;
+
+  --color-accent: #e2543a;
+  --color-accent-ink: #b83a23;
+  --color-accent-soft: #f7e2dc;
+
+  --color-success: #2c6e49;
+
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+
+  --animate-rise: rise 0.7s var(--ease-out) both;
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  @apply bg-canvas text-ink font-sans antialiased;
+  font-size: 16px;
+  letter-spacing: -0.01em;
+  caret-color: var(--color-accent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+input:focus-visible,
+textarea:focus-visible {
+  outline: none;
+}
+
+::selection {
+  @apply bg-accent/20 text-ink;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-rise {
+    animation: none;
+  }
+}

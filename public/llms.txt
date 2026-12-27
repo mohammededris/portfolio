@@ -1,0 +1,45 @@
+# AnyLabs — Mohammed Nasser
+
+> Backend engineer at AnyLabs based in Cairo, Egypt, building reliable APIs, full-stack web products, and well-tested TypeScript/Node.js systems.
+
+## Profile
+
+- Name: Mohammed Nasser
+- Brand: AnyLabs
+- Role: Backend Engineer
+- Location: Cairo, Egypt
+- Current Role: Backend Engineering Intern, Meta Software (Sep 2026–Present)
+- Education: B.Sc. in Computer and Software Engineering, Misr University for Science and Technology (MUST), 2022–2027
+- Website: https://me.anylabs.dev/
+- Email: mohammededris@anylabs.dev
+- Phone: +20 114 588 9968
+- GitHub: https://github.com/mohammededris
+- LinkedIn: https://www.linkedin.com/in/mohammed-nasser-4752bb24b/
+
+## Pages
+
+- [Home](https://me.anylabs.dev/): Overview, snapshot, core stack, and frequently asked questions.
+- [Projects](https://me.anylabs.dev/projects): Selected full-stack and backend builds with live demos.
+- [About](https://me.anylabs.dev/about): Experience, education, technical skillset, certifications, and contact links.
+- [Contact](https://me.anylabs.dev/contact): Contact form protected by Cloudflare Turnstile and direct email link.
+
+## Selected Projects
+
+- [MUSTCapacity](https://mustcapacity.anylabs.dev/) (2025): Full-stack seat availability notification system for MUST students with change detection and automated WhatsApp API workflows. Sent 3,000+ notifications. Stack: Express.js, MongoDB, React, Clerk, WhatsApp API.
+- [MUSTScheduleMaker](https://mustschedulemaker.anylabs.dev/) (2025): AI-powered course schedule creator using Azure AI Foundry behind RESTful Express.js and MongoDB APIs. Deployed on Microsoft Azure and processed 600+ API requests. Stack: Express.js, MongoDB, React, Azure AI Foundry.
+- [Benago](https://benago-landing-page.vercel.app/) (2026): Full-stack online courses platform for a client (in active development). Live React landing page and Clerk authentication with Express.js and MongoDB backend.
+
+## Technical Skills
+
+- Languages: TypeScript, JavaScript, HTML, CSS
+- Backend: Node.js, Express.js, REST APIs, JWT Authentication
+- Frontend: React.js
+- Databases & Testing: MongoDB, Jest, Supertest
+- Cloud & DevOps: AWS, Microsoft Azure, Docker, Kubernetes, Jenkins
+- Integrations & Tools: Azure AI Foundry, WhatsApp API, Clerk, Git
+
+## Certifications
+
+- React Web Development — DEPI, Round 1
+- DevOps — DEPI, Round 4
+- DevOps Training — Telecom Egypt (WE)
